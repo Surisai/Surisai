@@ -7,7 +7,6 @@
 💻 Aspiring **Software Developer** with a strong interest in **C++**, **JavaScript**, and **Databases**
 
 ---
-
 ## 🚀 What I'm Working On
 🌐 **Portfolio:** https://profile-beta-amber.vercel.app/
 
@@ -15,9 +14,7 @@
 - Designing and implementing **database systems** for e-commerce & delivery management
 - Strengthening **OOP**, **memory management**, and clean coding practices
 - Preparing projects for public release on GitHub
-
 ---
-
 ## 💻 Programming Languages
 ![C++](https://img.shields.io/badge/C++-00599C?logo=c%2B%2B&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
