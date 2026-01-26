@@ -1,5 +1,5 @@
 # 👋 Hi, I'm Preeya
-![Profile Views](https://komarev.com/ghpvc/?username=Preeya_S&label=Profile%20Views&color=blue&style=flat)
+![View](https://komarev.com/ghpvc/?username=Surisai&label=Profile%20Views&color=blue&style=flat)
 ---
 
 🎓 **Computer Programming & Analysis (CPA) Student @ Seneca Polytechnic**  
@@ -46,11 +46,6 @@
 
 ---
 
-## 🛠 Tools & Version Control
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
-
----
 
 ## 📫 Let's Connect
 
