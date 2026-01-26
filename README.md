@@ -1,5 +1,5 @@
 # 👋 Hi, I'm Preeya
-![View](https://komarev.com/ghpvc/?username=Surisai&label=Profile%20Views&color=blue&style=flat)
+
 ---
 
 🎓 **Computer Programming & Analysis (CPA) Student @ Seneca Polytechnic**  
@@ -43,7 +43,6 @@
 
 ---
 
-
 ## 📫 Let's Connect
 
 💬 Open to collaboration, learning opportunities, and internships.
@@ -52,3 +51,4 @@
 🔗 **LinkedIn:** https://www.linkedin.com/in/preeya-su  
 
 ✨ *More projects coming soon — building in public!*
+![View](https://komarev.com/ghpvc/?username=Surisai&label=Profile%20Views&color=blue&style=flat)
