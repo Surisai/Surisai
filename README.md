@@ -8,7 +8,7 @@
 
 ---
 ## 🚀 What I'm Working On
-🌐 **Portfolio:** https://profile-beta-amber.vercel.app/
+🌐 **Portfolio:**[ https://preeya-port.vercel.app/] 
 
 - Building academic & personal projects using **C++, JavaScript, HTML, and CSS**
 - Designing and implementing **database systems** for e-commerce & delivery management
