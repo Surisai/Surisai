@@ -7,7 +7,7 @@
 💻 Aspiring **Software Developer** with a strong interest in **C++**, **JavaScript**, and **Databases**
 
 ---
-## 🚀 What I'm Working On
+## What I'm Working On
 🌐 **Portfolio:**[ https://preeya-port.vercel.app/] 
 
 - Building academic & personal projects using **C++, JavaScript, HTML, and CSS**
@@ -17,10 +17,9 @@
 ---
 ## 💻 Programming Languages
 ![C++](https://img.shields.io/badge/C++-00599C?logo=c%2B%2B&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
-![Swift](https://img.shields.io/badge/Swift-FA7343?logo=swift&logoColor=white)
+![Sql]
 
 
 ## 📫 Let's Connect
