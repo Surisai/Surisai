@@ -27,7 +27,7 @@ An interactive dashboard that compares 25,000+ rental listings across Canada by 
 
 **Tools:** Python, pandas, Plotly, Streamlit · *RentFaster listings, June 2024*
 
----
+----
 
 ## 🛠️ Skills
 
