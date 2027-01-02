@@ -57,4 +57,4 @@ An interactive dashboard that compares 25,000+ rental listings across Canada by 
 
 ## 📫 Let's connect
 
-[LinkedIn](https://www.linkedin.com/in/preeya-su) · [Portfolio](https://preeya-port.vercel.app/)
+[LinkedIn](https://www.linkedin.com/in/preeya-su) · [Portfolio](https://my-preeya-m.vercel.app)
